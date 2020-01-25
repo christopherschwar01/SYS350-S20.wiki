@@ -1,4 +1,4 @@
-ESXi Deployment
+### ESXi Deployment
 
 Server configuration:
 - Group name: SYS350-02-ESX.cyber.local
