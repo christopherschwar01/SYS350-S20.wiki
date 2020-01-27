@@ -1,6 +1,6 @@
 ### Install and configure an instance of vCenter Server and Platform Services Controller on a Windows virtual machine. 
 
-Your Windows virtual machine must meet the vCenter system requirements to install successfully.
+Your Windows virtual machine must meet the vCenter system requirements to install successfully.  The virtual machine will serve as the access point for the vCenter Server which will be accessible from outside the virtual machine.  Make sure the virtual machine and the host are on the same network to enable access to the appliance.  
 
 * Download vCenter Server Installer for Windows
 * Prep vCenter Server Databases for Install
