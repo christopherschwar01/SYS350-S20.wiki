@@ -6,6 +6,8 @@ Server configuration:
 - Default Gateway: 192.168.3.250
 - DNS: 192.168.4.2
 
-Installation Issues:
+Installation Issues & Notes:
 - Group 2 was unable to reach the vCenter login page because the IP addresses of the first 3 groups were not configured correctly.  These were working once the servers were setup in the rack.
-- Disabling IPv6 to increase connection speed 
+- Disable IPv6  in network manager to increase connection speed 
+- Make sure all VLAN ports are enabled for easier server rack install
+
