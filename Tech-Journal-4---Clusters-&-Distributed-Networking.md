@@ -38,3 +38,13 @@ To create a distributed switch:
 - Create a default port group by checking the box
 - Optionally specify a custom port group name
 
+To add hosts to the distributed switch, navigate to the distributed switch in vSphere Web Client.
+- From the Actions menu select Add and Manage Hosts
+- Select Add Hosts and click Next
+- Click New hosts and select the specified hosts in the data center, then click OK and Next
+- On the select network adapter page, select the tasks for configuring network adapters to the distributed switch and click Next
+- On the Manage physical network adapters page, configure each physical NIC on the distributed switch.  Select a physical NIC, then click Assign up link.  Select the appropriate up link for the host and click OK.
+- On the Manage VMkernel network adapters page, configure adapters by clicking Assign port group
+- Select the appropriate distributed port group and click OK
+- Review impacted services and the level of impact
+- Click Next and assign the specified port groups to the virtual machine or select individual network adapters
