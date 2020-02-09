@@ -13,7 +13,7 @@
   * Select to user embedded vCenter Server database 
   * Configure appropriate network settings on the Network Settings setup page
   * Configure time settings and synchronization, enable SSH access
-  * After completing the setup, you should be able to access your ESXi server by going to your address:
+  * After completing the setup, you should be able to access your ESXi server from the vCenter appliance by going to your address:
      https://groupname.cyber.local
 * Login with your administrator account @vsphere.local domain
 
