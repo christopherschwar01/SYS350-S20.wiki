@@ -1,8 +1,8 @@
 ### vCenter Installation and Configuration
 
 1. Deploy vCenter Server Appliance 6.5 to ESXi group server
-* Download vCenter Server Appliance Installer
-* Install Client Integration Plug-In
+2. Download vCenter Server Appliance Installer
+3. Install Client Integration Plug-In
 * Deploy the vCenter Server Appliance with Embedded Platform Services Controller 
   * Specify the ESXi Server IP address to connect to 
   * Enter login information for admin account on ESXi server
