@@ -1,4 +1,4 @@
-### vCenter Deploying Host Profiles
+### Deploying Host Profiles
 
 
 Host profiles are used to manage and create configuration profiles across a large cluster of environments.  
