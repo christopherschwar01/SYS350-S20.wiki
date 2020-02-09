@@ -1,4 +1,4 @@
-### Alternative methods for deploying ESXi server host profiles.
+### Alternative methods for deploying ESXi server host profiles
 
 Host profiles can be deployed using many different methods.  These can include duplicating a host profile, copying settings from an existing host to a new profile, and auto deploy of profiles to a group of hosts.  
 
