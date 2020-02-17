@@ -1,0 +1,3 @@
+VMware vSAN Storage is a software-based distributed storage platform solution which combines compute and storage resources of multiple ESXi hosts.  When designing a vSAN cluster, hardware choices are more limited compared to traditional storage.  
+
+vSAN storage design allows the management of compute resources.  Storage policies can be defined and applied to virtual machines shared across computer hardware requirements.  
