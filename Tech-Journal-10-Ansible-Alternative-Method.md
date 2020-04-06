@@ -1,0 +1,3 @@
+Alternative methods for PowerCLI automation could include additional usage of automation tools such as Ansible.  Ansible could be used to complete many maintenance tasks which can be automated using PowerCLI code.  
+
+Ansible for VMware can be used to automate vSphere management, including but not limited to tasks such as deploying a VM from a template, management of vSphere datacenters, clusters, hosts and guests, and configuration of settings such as vSwitches, DNS, and firewall rules including NAT gateway rules.
