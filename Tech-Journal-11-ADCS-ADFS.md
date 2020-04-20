@@ -18,3 +18,31 @@ This role is installed on your domain controller to manage and issue/revoke cert
 - Select RSA#Microsoft Software Key Storage Provider length 2048 SHA256
 - Leave all additional defaults and click Configure
 
+### Create Certificate Template for Workstation and Client Authentication:
+- Open Control panel - Administrative Tools - Certification Authority
+- Right-click Certificate Template > Manage
+- Right-click Workstation Authentication > Duplicate TEmplate
+- Type display name on General Tab
+- Specify validity period of 2 years, and check "Publish certificate in Active Directory" and "Do not automatically reenroll if a duplicate certificate exists in Active Directory"
+- Select Security tab
+- Select Domain Computers - check Allow Read / Autoenroll
+- Select Extensions tab
+- Select Application Policies - Edit
+- Click Add > Server Authentication
+- Select Subject Name tab
+- Check "DNS Name" and User principal name (UPN)
+- Open Certification Authority window - right-click Certification Template > New > Cert template to issue
+- Select previously generated new template and click Ok.
+
+### Configure Group Policy for Automatic Certificate Enrollment:
+- Open Control Panel - Administrative tools - Group Policy Management
+- Right-click specified domain policy and click "Create a GPO in this domain, and Link it here..."
+- Enter name "Automatic Certificate Enrollment" and click OK
+- Right-click the GPO and Edit
+- Under Computer Configuration > Policies > Windows Settings > Security Settings > Public Key Policies right-click Certificate Services Client - Certificate Enrollment Policy - Properties
+- Under Configuration Model select Enabled
+- Make sure the default is checked and click Ok
+- Next, right-click Properties on Cert Service Client - Auto Enrollment
+- Change Config Model to Enabled and check both boxes
+-Right-click GPO and check Enforced
+- Right-click OU and select Group Policy Update
