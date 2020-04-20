@@ -46,3 +46,10 @@ This role is installed on your domain controller to manage and issue/revoke cert
 - Change Config Model to Enabled and check both boxes
 -Right-click GPO and check Enforced
 - Right-click OU and select Group Policy Update
+
+### ADFS
+* Install and Configure ADFS Role on ADFS domain controller with Service Account
+* Generate and Import Self-Signed Certificate for ADFS - *Select larger key size to avoid TLS errors*
+* Enable KDS Root Key
+* Enable Device Registration
+* Enable Test Sign in Page 
