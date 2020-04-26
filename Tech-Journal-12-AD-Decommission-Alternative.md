@@ -1,0 +1,1 @@
+As an alternative to the lab, one could alternatively run these processes to decommission Active Directory and uninstall server features by writing PowerShell or Ansible scripts for each process outlined.  
